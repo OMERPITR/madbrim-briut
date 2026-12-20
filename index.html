@@ -296,7 +296,7 @@ h1,h2,h3,h4,.q2,.lead,summary,.dh p{text-wrap:balance}p,li,dd,td,small,.ans p{te
 .lrn-note b{display:block;margin-bottom:2px}
 .lrn-mode{display:flex;gap:8px;margin:0 0 12px}.lrn-mode button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px;font:inherit;font-weight:700;color:var(--deep);cursor:pointer}.lrn-mode button.on{background:var(--deep);border-color:var(--deep);color:#fff}
 .lrn-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.lrn-cats button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:13.5px;cursor:pointer;color:var(--ink)}.lrn-cats button.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.lrn-card{max-width:760px}.lrn-src{font-size:12.5px;color:#7a8199;margin:0 0 4px}
+.lrn-card{max-width:760px}.lrn-prog{height:8px;background:#E8ECF4;border-radius:99px;overflow:hidden;margin:0 0 4px;max-width:760px}.lrn-prog div{height:100%;background:var(--blue);border-radius:99px}.lrn-list{max-width:760px}.lrn-src{font-size:12.5px;color:#7a8199;margin:0 0 4px}
 .lrn-score{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:12px 0 0;font-size:14px;color:#555}
 .lrn-score button{border:0;background:none;color:var(--blue);font:inherit;cursor:pointer;text-decoration:underline}
 .fc-ans{background:#F4F7FC;border-radius:14px;padding:12px 14px;margin-top:10px;line-height:1.6}
@@ -470,7 +470,7 @@ function route(){if(typeof STANDALONE!=='undefined'&&STANDALONE)document.body.cl
 let SS=(()=>{try{const s=JSON.parse(localStorage.getItem('simS'));if(s&&s.fam)return s}catch(e){}return null})()||{fam:[{r:'מבוטח ראשי',a:40,x:'m',sm:0,p:{drug:1,trn:1,abr:1},s:'s2',ci:0,ca:0}],disc:'auto',ex:0,idx:1,cd:{harel:0,migdal:0,fnx:0,menora:0},det:0};
 const simSave=()=>{try{localStorage.setItem('simS',JSON.stringify(SS))}catch(e){}};
 const LS={g(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const NEWS=[['2026-12-20','חדש: לימוד ותרגול – שאלות אמריקאיות וכרטיסיות על כל השאלות בפורטל','#/learn'],['2026-12-20','אימות מול הפוליסה: תשובות שעדיין בבירור מסומנות ⚠, ונוספו 5 תשובות חדשות','#/field'],['2026-12-19','אפליקציה לטלפון: מתקינים בלחיצה, עובדת גם בלי אינטרנט','#/app'],['2026-12-19','תשובה מרוכזת לסוכן: מוסיפים כמה תשובות ושולחים בהודעה אחת','#/field'],['2026-12-19','וואטסאפ לסוכן: שולחים תשובה או הצעת מחיר לסוכן בלחיצה','#/field'],['2026-12-19','תרופות מחוץ לסל: ההשוואה עודכנה לפוליסה שנמכרת היום','#/cmp/drug'],['2026-12-19','מחירי המתחרים במחלות קשות, בסרטן ובייעוצים – בסימולטור','#/sim'],['2026-12-19','"למה כלל" חדש: בכל נתון – כלל מול המתחרים, ובכמה','#/cmp'],['2026-12-19','תביעות וטלפונים: תהליך לפי סוג תביעה וחיוג בלחיצה','#/contact'],['2026-12-18','סימולטור מחירים למשפחה – 5 חברות, עם הנחות כלל','#/sim'],['2026-12-18','שאלות מהשטח: 69 שאלות מהקבוצה עם תשובה','#/field']];
+const NEWS=[['2026-12-20','חדש: לימוד ותרגול – כל שאלה פעם אחת, ומה שלא ידעת חוזר עד שתדע','#/learn'],['2026-12-20','אימות מול הפוליסה: תשובות שעדיין בבירור מסומנות ⚠, ונוספו 5 תשובות חדשות','#/field'],['2026-12-19','אפליקציה לטלפון: מתקינים בלחיצה, עובדת גם בלי אינטרנט','#/app'],['2026-12-19','תשובה מרוכזת לסוכן: מוסיפים כמה תשובות ושולחים בהודעה אחת','#/field'],['2026-12-19','וואטסאפ לסוכן: שולחים תשובה או הצעת מחיר לסוכן בלחיצה','#/field'],['2026-12-19','תרופות מחוץ לסל: ההשוואה עודכנה לפוליסה שנמכרת היום','#/cmp/drug'],['2026-12-19','מחירי המתחרים במחלות קשות, בסרטן ובייעוצים – בסימולטור','#/sim'],['2026-12-19','"למה כלל" חדש: בכל נתון – כלל מול המתחרים, ובכמה','#/cmp'],['2026-12-19','תביעות וטלפונים: תהליך לפי סוג תביעה וחיוג בלחיצה','#/contact'],['2026-12-18','סימולטור מחירים למשפחה – 5 חברות, עם הנחות כלל','#/sim'],['2026-12-18','שאלות מהשטח: 69 שאלות מהקבוצה עם תשובה','#/field']];
 const LV=LS.g('lv',''),TODAY=new Date().toISOString().slice(0,10);
 const SALE_END=new Date('2026-12-31T23:59:00+02:00');
 function daysLeft(){return Math.ceil((SALE_END-Date.now())/864e5)}
@@ -672,7 +672,7 @@ function simPre(i,t){const m=SS.fam[i];m.p={drug:1,trn:1,abr:1};m.s=t==='b'?'0':
 
 function qf(i){const q=norm(i.value);i.nextElementSibling.querySelectorAll('details').forEach(d=>d.style.display=!q||norm(d.textContent).includes(q)?'':'none')}
 
-/* ---- לימוד ותרגול: הכל בזיכרון בלבד, לא נשמר ---- */
+/* ---- לימוד ותרגול: התקדמות נשמרת רק במכשיר (localStorage 'lrn') ---- */
 const LRN=(()=>{const seenQ=new Set(),Q=[],FC=[];
  const ok=(a)=>a&&!UNV.test(a);
  const addQ=(q,o,a,c,yn)=>{const k=norm(q);if(seenQ.has(k)||!ok(a))return;seenQ.add(k);Q.push([q,o,a,c||'כללי',yn?1:0])};
@@ -683,34 +683,66 @@ const LRN=(()=>{const seenQ=new Set(),Q=[],FC=[];
  AK.NC.forEach(n=>addQ(n[0]+' – מכוסה?','N',n[2],'לא מכוסה'));
  const seenF=new Set(),addF=(q,a,c)=>{const k=norm(q);if(seenF.has(k)||!ok(a))return;seenF.add(k);FC.push([q,a,c||'כללי'])};
  FQ.forEach(f=>addF(f[0],f[1],f[2]));F.forEach(f=>addF(f[1],f[2],f[3]));QZ.forEach(q=>addF(q[0],(q[1]==='Y'?'מכוסה. ':q[1]==='N'?'לא מכוסה. ':'רק בתנאים. ')+q[2],'מקרים מהשטח'));AK.NC.forEach(n=>addF(n[0]+' – מכוסה?','לא. '+n[2],'לא מכוסה'));
- return {Q,FC,m:'q',cat:'',ord:[],i:0,sel:null,rev:false,ok:0,t:0,kn:0,ft:0}})();
-function lrnList(){const L=LRN.m==='q'?LRN.Q:LRN.FC;return LRN.cat?L.map((x,i)=>[x,i]).filter(([x])=>(LRN.m==='q'?x[3]:x[2])===LRN.cat).map(([,i])=>i):L.map((_,i)=>i)}
-function lrnShuffle(){const a=lrnList();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}LRN.ord=a;LRN.i=0;LRN.sel=null;LRN.rev=false}
-function lrnMode(m){LRN.m=m;LRN.cat='';lrnShuffle();route()}
-function lrnCat(c){LRN.cat=c;lrnShuffle();route()}
-function lrnPick(o){if(LRN.sel)return;LRN.sel=o;const q=LRN.Q[LRN.ord[LRN.i]];LRN.t++;if(q[1]===o)LRN.ok++;route()}
-function lrnNext(){LRN.i=(LRN.i+1)%LRN.ord.length;if(!LRN.i)lrnShuffle();LRN.sel=null;LRN.rev=false;route()}
+ const st=LS.g('lrn',null)||{};['q','f'].forEach(m=>{st[m]=st[m]||{};['ok','bad','hid'].forEach(x=>st[m][x]=st[m][x]||[])});
+ return {Q,FC,st,m:'q',v:'p',cat:'',cur:-1,sel:null,rev:false,step:0,due:[],last:null}})();
+const lk=x=>norm(x[0]).slice(0,140);
+const lSave=()=>LS.s('lrn',LRN.st);
+const lS=()=>LRN.st[LRN.m];
+const lL=()=>LRN.m==='q'?LRN.Q:LRN.FC;
+const lCat=x=>LRN.m==='q'?x[3]:x[2];
+const lHas=(set,k)=>lS()[set].includes(k);
+function lAdd(set,k){const s=lS();if(!s[set].includes(k))s[set].push(k)}
+function lDel(set,k){const s=lS();s[set]=s[set].filter(z=>z!==k)}
+function lPool(){const L=lL();return L.map((x,i)=>[x,i]).filter(([x])=>!LRN.cat||lCat(x)===LRN.cat)}
+function lPick(){const L=lL(),P=lPool();LRN.step++;LRN.sel=null;LRN.rev=false;
+ const di=LRN.due.findIndex(d=>d.m===LRN.m&&d.at<=LRN.step&&lHas('bad',d.k));
+ if(di>=0){const k=LRN.due.splice(di,1)[0].k;const j=L.findIndex(x=>lk(x)===k);if(j>=0&&(!LRN.cat||lCat(L[j])===LRN.cat)){LRN.cur=j;return}}
+ const fresh=P.filter(([x])=>{const k=lk(x);return !lHas('ok',k)&&!lHas('bad',k)&&!lHas('hid',k)});
+ if(fresh.length){LRN.cur=fresh[Math.floor(Math.random()*fresh.length)][1];return}
+ const bad=P.filter(([x])=>lHas('bad',lk(x))&&lk(x)!==LRN.last);
+ if(bad.length){LRN.cur=bad[Math.floor(Math.random()*bad.length)][1];return}
+ const bad1=P.filter(([x])=>lHas('bad',lk(x)));LRN.cur=bad1.length?bad1[0][1]:-1}
+function lResult(good){const x=lL()[LRN.cur],k=lk(x);LRN.last=k;
+ if(good){lDel('bad',k);lAdd('ok',k)}else{lAdd('bad',k);lDel('ok',k);LRN.due.push({m:LRN.m,k,at:LRN.step+5})}lSave()}
+function lrnMode(m){LRN.m=m;LRN.cat='';LRN.v='p';lPick();route()}
+function lrnView(v){LRN.v=v;route()}
+function lrnCat(c){LRN.cat=c;lPick();route()}
+function lrnPick(o){if(LRN.sel)return;LRN.sel=o;lResult(LRN.Q[LRN.cur][1]===o);route()}
+function lrnNext(){lPick();route()}
 function lrnRev(){LRN.rev=true;route()}
-function lrnKnew(k){LRN.ft++;if(k)LRN.kn++;lrnNext()}
-function lrnReset(){LRN.ok=LRN.t=LRN.kn=LRN.ft=0;lrnShuffle();route()}
-VW.learn=()=>{if(!LRN.ord.length)lrnShuffle();const isQ=LRN.m==='q',L=isQ?LRN.Q:LRN.FC;
- const cats=[...new Set(L.map(x=>isQ?x[3]:x[2]))].filter(Boolean).sort((a,b)=>L.filter(x=>(isQ?x[3]:x[2])===b).length-L.filter(x=>(isQ?x[3]:x[2])===a).length).slice(0,12);
- const n=LRN.ord.length,x=L[LRN.ord[LRN.i]];
- let card='';
- if(isQ){const ok=LRN.sel&&LRN.sel===x[1],LB=x[4]?{Y:'כן',P:'רק בתנאים',N:'לא'}:QL;
-  card=`<div class="dcard quiz lrn-card"><p class="lrn-src">שאלה ${LRN.i+1} מתוך ${n} · ${esc(x[3])}</p><p class="qq">${esc(x[0])}</p>
-  <div class="qopts">${['Y','P','N'].map(o=>`<button class="${LRN.sel?(o===x[1]?'right':o===LRN.sel?'wrong':'dim'):''}" onclick="lrnPick('${o}')" ${LRN.sel?'disabled':''}>${LB[o]}</button>`).join('')}</div>
-  ${LRN.sel?`<div class="qres ${ok?'ok':'no'}"><b>${ok?'נכון!':'לא נכון – התשובה: '+LB[x[1]]}</b><p>${esc(x[2])}</p></div><div class="qfoot"><button class="qnx" onclick="lrnNext()">שאלה הבאה ›</button></div>`:''}
-  <div class="lrn-score"><span>בסשן הזה: ${LRN.ok} נכונות מתוך ${LRN.t}</span><button onclick="lrnReset()">התחלה מחדש</button></div></div>`}
- else{card=`<div class="dcard quiz lrn-card"><p class="lrn-src">כרטיס ${LRN.i+1} מתוך ${n} · ${esc(x[2])}</p><p class="qq">${esc(x[0])}</p>
-  ${LRN.rev?`<div class="fc-ans">${esc(x[1])}</div><div class="fc-btns"><button class="y" onclick="lrnKnew(1)">ידעתי ✓</button><button class="n" onclick="lrnKnew(0)">לא ידעתי</button></div>`:`<div class="qfoot"><button class="qnx" onclick="lrnRev()">הצגת התשובה</button><button class="qnx" style="background:none;color:var(--blue)" onclick="lrnNext()">דילוג ›</button></div>`}
-  <div class="lrn-score"><span>בסשן הזה: ידעת ${LRN.kn} מתוך ${LRN.ft}</span><button onclick="lrnReset()">התחלה מחדש</button></div></div>`}
+function lrnKnew(k){lResult(!!k);lPick();route()}
+function lrnHide(k){lDel('bad',k);lAdd('hid',k);lSave();toast('הוסר מהרשימה');route()}
+function lrnBack(k){lDel('ok',k);lDel('hid',k);lSave();toast('יחזור לתרגול');route()}
+function lrnReset(){if(!confirm('לאפס את כל ההתקדמות בחלק הזה? כל השאלות יחזרו לתרגול.'))return;LRN.st[LRN.m]={ok:[],bad:[],hid:[]};LRN.due=[];lSave();lPick();route()}
+function lAns(x){return LRN.m==='q'?((x[4]?{Y:'כן',P:'רק בתנאים',N:'לא'}:QL)[x[1]]+'. '+x[2]):x[1]}
+VW.learn=()=>{const isQ=LRN.m==='q',L=lL(),S=lS();if(LRN.cur<0||!L[LRN.cur])lPick();
+ const kOf=new Map(L.map(x=>[lk(x),x]));
+ const cats=[...new Set(L.map(lCat))].filter(Boolean).sort((a,b)=>L.filter(x=>lCat(x)===b).length-L.filter(x=>lCat(x)===a).length).slice(0,12);
+ const P=lPool(),left=P.filter(([x])=>{const k=lk(x);return !S.ok.includes(k)&&!S.hid.includes(k)}).length,doneN=P.length-left;
+ const okL=S.ok.filter(k=>kOf.has(k)),badL=S.bad.filter(k=>kOf.has(k));
+ const pct=P.length?Math.round(doneN/P.length*100):0;
+ let body='';
+ if(LRN.v==='p'){const x=L[LRN.cur];
+  if(!x)body=`<div class="dcard quiz lrn-card"><p class="qq">🎉 סיימת את כל ${isQ?'השאלות':'הכרטיסיות'}${LRN.cat?' בנושא הזה':''}!</p><p>אפשר לעבור לנושא אחר, לעבור ל${isQ?'כרטיסיות':'שאלות'}, או להתחיל מחדש.</p><div class="qfoot"><button class="qnx" onclick="lrnReset()">התחלה מחדש</button></div></div>`;
+  else if(isQ){const ok=LRN.sel&&LRN.sel===x[1],LB=x[4]?{Y:'כן',P:'רק בתנאים',N:'לא'}:QL,again=lHas('bad',lk(x))&&!LRN.sel;
+   body=`<div class="dcard quiz lrn-card"><p class="lrn-src">${again?'🔁 שאלה לחזרה · ':''}${esc(x[3])}</p><p class="qq">${esc(x[0])}</p>
+   <div class="qopts">${['Y','P','N'].map(o=>`<button class="${LRN.sel?(o===x[1]?'right':o===LRN.sel?'wrong':'dim'):''}" onclick="lrnPick('${o}')" ${LRN.sel?'disabled':''}>${LB[o]}</button>`).join('')}</div>
+   ${LRN.sel?`<div class="qres ${ok?'ok':'no'}"><b>${ok?'נכון!':'התשובה: '+LB[x[1]]+' – השאלה תחזור אליך בהמשך'}</b><p>${esc(x[2])}</p></div><div class="qfoot"><button class="qnx" onclick="lrnNext()">הבאה ›</button></div>`:''}</div>`}
+  else{const again=lHas('bad',lk(x))&&!LRN.rev;
+   body=`<div class="dcard quiz lrn-card"><p class="lrn-src">${again?'🔁 כרטיס לחזרה · ':''}${esc(x[2])}</p><p class="qq">${esc(x[0])}</p>
+   ${LRN.rev?`<div class="fc-ans">${esc(x[1])}</div><div class="fc-btns"><button class="y" onclick="lrnKnew(1)">ידעתי ✓</button><button class="n" onclick="lrnKnew(0)">עוד לא – תחזיר לי</button></div>`:`<div class="qfoot"><button class="qnx" onclick="lrnRev()">הצגת התשובה</button></div>`}</div>`}
+ }else{const isBad=LRN.v==='bad',K=isBad?badL:okL;
+  body=K.length?`<div class="qa lrn-list">${K.slice().reverse().map(k=>{const x=kOf.get(k);return `<details><summary>${esc(x[0])}</summary><div>${esc(lAns(x))}<div class="fc-btns" style="margin-top:10px">${isBad?`<button onclick='lrnHide(${JSON.stringify(k).replace(/'/g,"&#39;")})'>הסרה מהרשימה</button>`:`<button onclick='lrnBack(${JSON.stringify(k).replace(/'/g,"&#39;")})'>להחזיר לתרגול</button>`}</div></div></details>`}).join('')}</div>`
+   :`<p class="empty">${isBad?'אין כרגע שאלות לחזרה 👌':'עוד אין כאן שאלות. מה שתענה נכון יופיע כאן.'}</p>`}
  return `<div class="wrap sec"><h2 class="t">לימוד ותרגול</h2>
- <div class="lrn-note" role="note"><b>אזור לימוד אישי בלבד</b>התשובות והניקוד שלך לא נשמרים ולא נבדקים על ידי אף אחד. זה לא מבחן ולא בדיקה – רק תרגול ולימוד לשימוש אישי. בריענון הדף הכל מתאפס.</div>
- <div class="lrn-mode" role="tablist"><button class="${isQ?'on':''}" onclick="lrnMode('q')">שאלות אמריקאיות (${LRN.Q.length})</button><button class="${!isQ?'on':''}" onclick="lrnMode('f')">כרטיסיות שאלה-תשובה (${LRN.FC.length})</button></div>
- <div class="lrn-cats"><button class="${!LRN.cat?'on':''}" onclick="lrnCat('')">הכל</button>${cats.map(c=>`<button class="${LRN.cat===c?'on':''}" onclick='lrnCat(${JSON.stringify(c).replace(/'/g,"&#39;")})'>${esc(c)}</button>`).join('')}</div>
- ${card}
- <p class="fine" style="margin-top:14px">השאלות נבנו מהתשובות המאומתות בפורטל (שאלות מהשטח, מקרים, לא מכוסה). תשובות שעדיין בבירור מול החטיבות (⚠) לא נכללות.</p></div>`};
+ <div class="lrn-note" role="note"><b>אזור לימוד אישי</b>ההתקדמות שלך נשמרת רק בדפדפן במכשיר שלך, כדי שלא תקבל את אותה שאלה פעמיים. היא לא נשלחת לאף אחד ולא נבדקת – זה לא מבחן, רק תרגול לשימוש אישי. אפשר להסיר שאלות מהרשימות או לאפס הכל בכל רגע.</div>
+ <div class="lrn-mode" role="tablist"><button class="${isQ?'on':''}" onclick="lrnMode('q')">שאלות אמריקאיות (${LRN.Q.length})</button><button class="${!isQ?'on':''}" onclick="lrnMode('f')">כרטיסיות (${LRN.FC.length})</button></div>
+ <div class="lrn-cats">${[['p','תרגול'],['bad','לחזרה ('+badL.length+')'],['ok','ידעתי ('+okL.length+')']].map(([v,l])=>`<button class="${LRN.v===v?'on':''}" onclick="lrnView('${v}')">${l}</button>`).join('')}</div>
+ ${LRN.v==='p'?`<div class="lrn-prog"><div style="width:${pct}%"></div></div><p class="lrn-src">${doneN} מתוך ${P.length} ${LRN.cat?'בנושא '+esc(LRN.cat):''} · נשארו ${left}</p>
+ <div class="lrn-cats"><button class="${!LRN.cat?'on':''}" onclick="lrnCat('')">כל הנושאים</button>${cats.map(c=>`<button class="${LRN.cat===c?'on':''}" onclick='lrnCat(${JSON.stringify(c).replace(/'/g,"&#39;")})'>${esc(c)}</button>`).join('')}</div>`:''}
+ ${body}
+ <div class="lrn-score"><span>שאלה שלא ידעת חוזרת אליך אחרי כמה שאלות, עד שתענה עליה נכון.</span><button onclick="lrnReset()">איפוס התקדמות</button></div>
+ <p class="fine" style="margin-top:14px">השאלות נבנו מהתשובות המאומתות בפורטל. תשובות שעדיין בבירור מול החטיבות (⚠) לא נכללות.</p></div>`};
 addEventListener('hashchange',route);route();
 if(matchMedia('(min-width:901px)').matches&&document.body.classList.contains('home')){const i=document.querySelector('.big input');if(i)i.focus({preventScroll:true})}
 addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();(document.querySelector('.big input')||document.querySelector('.hq input')).focus()}});
