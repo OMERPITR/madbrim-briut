@@ -291,6 +291,17 @@ h1,h2,h3,h4,.q2,.lead,summary,.dh p{text-wrap:balance}p,li,dd,td,small,.ans p{te
 .vsr b,.kpis.vs b,.cx-big b{overflow-wrap:normal;word-break:keep-all}
 .ab,.tabbar a,.mbar span,#bkbar,.allt,button{overflow-wrap:normal}
 .wprev textarea{line-height:1.55}
+
+.lrn-note{background:#FFF8E6;border:1px solid #F2D58A;border-radius:16px;padding:12px 14px;margin:0 0 16px;font-size:14.5px;line-height:1.55;color:#5a4610}
+.lrn-note b{display:block;margin-bottom:2px}
+.lrn-mode{display:flex;gap:8px;margin:0 0 12px}.lrn-mode button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px;font:inherit;font-weight:700;color:var(--deep);cursor:pointer}.lrn-mode button.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.lrn-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.lrn-cats button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:13.5px;cursor:pointer;color:var(--ink)}.lrn-cats button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.lrn-card{max-width:760px}.lrn-src{font-size:12.5px;color:#7a8199;margin:0 0 4px}
+.lrn-score{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:12px 0 0;font-size:14px;color:#555}
+.lrn-score button{border:0;background:none;color:var(--blue);font:inherit;cursor:pointer;text-decoration:underline}
+.fc-ans{background:#F4F7FC;border-radius:14px;padding:12px 14px;margin-top:10px;line-height:1.6}
+.fc-btns{display:flex;gap:8px;margin-top:10px}.fc-btns button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px;font:inherit;font-weight:700;cursor:pointer}
+.fc-btns .y{border-color:#2e9b4f;color:#1d6e37}.fc-btns .n{border-color:#d14b4b;color:#a33}
 </style>
 <link rel="manifest" href="app/manifest.json"><meta name="theme-color" content="#293768"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="מדברים בריאות"><link rel="apple-touch-icon" href="app/apple-touch-icon.png"><link rel="icon" type="image/png" href="app/icon-192.png">
 </head>
@@ -311,7 +322,7 @@ const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const norm=s=>String(s??'').toLowerCase().replace(/[״"׳']/g,'').replace(/יי/g,'י').replace(/וו/g,'ו');
 const S=EV.S, R=[...EV.E].sort((a,b)=>b.m-a.m), RK=Object.fromEntries(R.map(e=>[e.k,e]));
 const C=V['כיסויים'].slice(1), F=V['שאלות ותשובות'].slice(1), D=V['הנחות'].slice(1), PH=V['ספר טלפונים'].slice(1), CL=V['תהליכי תביעות'].slice(1);
-const NAV=[['','בית'],['cmp','השוואות'],['sim','סימולטור',1],['sit','מה קרה?'],['nc','לא מכוסה'],['rider','לפי נספח',0,1],['field','שאלות מהשטח',0,1],['disc','הנחות',0,1],['contact','תביעות וטלפונים',0,1],['old','פוליסות ישנות',0,1]];
+const NAV=[['','בית'],['cmp','השוואות'],['sim','סימולטור',1],['sit','מה קרה?'],['nc','לא מכוסה'],['learn','לימוד'],['rider','לפי נספח',0,1],['field','שאלות מהשטח',0,1],['disc','הנחות',0,1],['contact','תביעות וטלפונים',0,1],['old','פוליסות ישנות',0,1]];
 $('#nav').innerHTML=NAV.map(([k,l,h,sec])=>`<a href="#/${k}" data-k="${k}" class="${h?'hot':''} ${sec?'sec':''}">${l}</a>`).join('');
 $('#more').innerHTML=`<summary>עוד</summary><div>${NAV.filter(n=>n[3]).map(([k,l])=>`<a href="#/${k}" data-k="${k}" onclick="this.closest('details').open=false">${l}</a>`).join('')}</div>`;
 addEventListener('scroll',()=>document.querySelector('header').classList.toggle('sc',scrollY>8),{passive:true});
@@ -372,7 +383,7 @@ const VW={
    <a class="cmpband" href="#/cmp"><span class="c1"></span><div><span class="bub f">חדש</span><b>כלל מול המתחרים</b><p>${CM.map(c=>esc(c.t)).join(' · ')}</p></div><span class="btn go">←</span></a>
    <h2 class="t" style="font-size:28px">או בחרו מה קרה למבוטח</h2>
    <div class="sitp">${AK.SIT.map(x=>`<a class="bub" href="#/sit/${x.k}">${esc(x.t)}</a>`).join('')}</div>
-   <div class="quick"><a href="#/sim"><b>סימולטור מחירים</b><span>הצעה למשפחה מול כל החברות</span></a><a href="#/field"><b>שאלות מהשטח</b><span>${FQ.length} שאלות שעלו בקבוצה</span></a><a href="#/nc"><b>זה לא מכוסה?</b><span>${AK.NC.length} בקשות שאינן מכוסות</span></a><a href="#/disc"><b>הנחות כלל סייל</b><span>קודי הסכם ואחוזים</span></a><a href="#/contact"><b>תביעה או טלפון</b><span>איך מגישים ולמי מתקשרים</span></a><a href="#/rider"><b>לפי נספח</b><span>${R.length} נספחים ותנאים כלליים</span></a></div>
+   <div class="quick"><a class="qc" href="#/learn"><b>לימוד ותרגול</b><span>בודקים את עצמכם על כל השאלות</span></a><a href="#/sim"><b>סימולטור מחירים</b><span>הצעה למשפחה מול כל החברות</span></a><a href="#/field"><b>שאלות מהשטח</b><span>${FQ.length} שאלות שעלו בקבוצה</span></a><a href="#/nc"><b>זה לא מכוסה?</b><span>${AK.NC.length} בקשות שאינן מכוסות</span></a><a href="#/disc"><b>הנחות כלל סייל</b><span>קודי הסכם ואחוזים</span></a><a href="#/contact"><b>תביעה או טלפון</b><span>איך מגישים ולמי מתקשרים</span></a><a href="#/rider"><b>לפי נספח</b><span>${R.length} נספחים ותנאים כלליים</span></a></div>
   </div>`,
  sim:()=>`<section class="cx-hero sm"><span class="c1"></span><div class="wrap"><span class="bub f">חדש</span><h1>כמה זה עולה בכלל?</h1><p>שלושה צעדים להצעה מדויקת למשפחה – ומיד רואים כמה הלקוח חוסך מול הראל, מגדל, הפניקס ומנורה.</p></div></section><div class="wrap" style="padding-top:26px;padding-bottom:70px" id="simv">${simHTML()}</div>`,
  field:()=>{const cats=[...new Set(FQ.map(f=>f[2]))];return `<div class="dh l"><div class="wrap"><span class="bub">מהקבוצה "מדברים בריאות"</span><h1>שאלות מהשטח</h1><p class="lead">השאלות שעובדים שאלו בקבוצה, עם תשובה לפי הפוליסה העדכנית.</p></div></div>
@@ -459,7 +470,7 @@ function route(){if(typeof STANDALONE!=='undefined'&&STANDALONE)document.body.cl
 let SS=(()=>{try{const s=JSON.parse(localStorage.getItem('simS'));if(s&&s.fam)return s}catch(e){}return null})()||{fam:[{r:'מבוטח ראשי',a:40,x:'m',sm:0,p:{drug:1,trn:1,abr:1},s:'s2',ci:0,ca:0}],disc:'auto',ex:0,idx:1,cd:{harel:0,migdal:0,fnx:0,menora:0},det:0};
 const simSave=()=>{try{localStorage.setItem('simS',JSON.stringify(SS))}catch(e){}};
 const LS={g(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const NEWS=[['2026-12-20','אימות מול הפוליסה: תשובות שעדיין בבירור מסומנות ⚠, ונוספו 5 תשובות חדשות','#/field'],['2026-12-19','אפליקציה לטלפון: מתקינים בלחיצה, עובדת גם בלי אינטרנט','#/app'],['2026-12-19','תשובה מרוכזת לסוכן: מוסיפים כמה תשובות ושולחים בהודעה אחת','#/field'],['2026-12-19','וואטסאפ לסוכן: שולחים תשובה או הצעת מחיר לסוכן בלחיצה','#/field'],['2026-12-19','תרופות מחוץ לסל: ההשוואה עודכנה לפוליסה שנמכרת היום','#/cmp/drug'],['2026-12-19','מחירי המתחרים במחלות קשות, בסרטן ובייעוצים – בסימולטור','#/sim'],['2026-12-19','"למה כלל" חדש: בכל נתון – כלל מול המתחרים, ובכמה','#/cmp'],['2026-12-19','תביעות וטלפונים: תהליך לפי סוג תביעה וחיוג בלחיצה','#/contact'],['2026-12-18','סימולטור מחירים למשפחה – 5 חברות, עם הנחות כלל','#/sim'],['2026-12-18','שאלות מהשטח: 69 שאלות מהקבוצה עם תשובה','#/field']];
+const NEWS=[['2026-12-20','חדש: לימוד ותרגול – שאלות אמריקאיות וכרטיסיות על כל השאלות בפורטל','#/learn'],['2026-12-20','אימות מול הפוליסה: תשובות שעדיין בבירור מסומנות ⚠, ונוספו 5 תשובות חדשות','#/field'],['2026-12-19','אפליקציה לטלפון: מתקינים בלחיצה, עובדת גם בלי אינטרנט','#/app'],['2026-12-19','תשובה מרוכזת לסוכן: מוסיפים כמה תשובות ושולחים בהודעה אחת','#/field'],['2026-12-19','וואטסאפ לסוכן: שולחים תשובה או הצעת מחיר לסוכן בלחיצה','#/field'],['2026-12-19','תרופות מחוץ לסל: ההשוואה עודכנה לפוליסה שנמכרת היום','#/cmp/drug'],['2026-12-19','מחירי המתחרים במחלות קשות, בסרטן ובייעוצים – בסימולטור','#/sim'],['2026-12-19','"למה כלל" חדש: בכל נתון – כלל מול המתחרים, ובכמה','#/cmp'],['2026-12-19','תביעות וטלפונים: תהליך לפי סוג תביעה וחיוג בלחיצה','#/contact'],['2026-12-18','סימולטור מחירים למשפחה – 5 חברות, עם הנחות כלל','#/sim'],['2026-12-18','שאלות מהשטח: 69 שאלות מהקבוצה עם תשובה','#/field']];
 const LV=LS.g('lv',''),TODAY=new Date().toISOString().slice(0,10);
 const SALE_END=new Date('2026-12-31T23:59:00+02:00');
 function daysLeft(){return Math.ceil((SALE_END-Date.now())/864e5)}
@@ -660,6 +671,46 @@ function simAll(i){const s=SS.fam[i];SS.fam.forEach(m=>{if(m!==s){m.p=JSON.parse
 function simPre(i,t){const m=SS.fam[i];m.p={drug:1,trn:1,abr:1};m.s=t==='b'?'0':'s2';if(t==='full'){Object.assign(m.p,{amb:1,diag:1,tech:1,onl:1});if(m.a<=20)m.p.kid=1}simR()}
 
 function qf(i){const q=norm(i.value);i.nextElementSibling.querySelectorAll('details').forEach(d=>d.style.display=!q||norm(d.textContent).includes(q)?'':'none')}
+
+/* ---- לימוד ותרגול: הכל בזיכרון בלבד, לא נשמר ---- */
+const LRN=(()=>{const seenQ=new Set(),Q=[],FC=[];
+ const ok=(a)=>a&&!UNV.test(a);
+ const addQ=(q,o,a,c,yn)=>{const k=norm(q);if(seenQ.has(k)||!ok(a))return;seenQ.add(k);Q.push([q,o,a,c||'כללי',yn?1:0])};
+ QZ.forEach(q=>addQ(q[0],q[1],q[2],'מקרים מהשטח'));
+ const cls=a=>{const w=String(a).trim();return /^כן[.,]/.test(w)?'Y':/^לא[.,]/.test(w)?'N':/^רק\s/.test(w)?'P':null};
+ FQ.forEach(f=>{const o=cls(f[1]);if(o)addQ(f[0].replace(/\?$/,'')+'?',o,f[1],f[2],1)});
+ F.forEach(f=>{const o=cls(f[2]);if(o)addQ(f[1],o,f[2],f[3],1)});
+ AK.NC.forEach(n=>addQ(n[0]+' – מכוסה?','N',n[2],'לא מכוסה'));
+ const seenF=new Set(),addF=(q,a,c)=>{const k=norm(q);if(seenF.has(k)||!ok(a))return;seenF.add(k);FC.push([q,a,c||'כללי'])};
+ FQ.forEach(f=>addF(f[0],f[1],f[2]));F.forEach(f=>addF(f[1],f[2],f[3]));QZ.forEach(q=>addF(q[0],(q[1]==='Y'?'מכוסה. ':q[1]==='N'?'לא מכוסה. ':'רק בתנאים. ')+q[2],'מקרים מהשטח'));AK.NC.forEach(n=>addF(n[0]+' – מכוסה?','לא. '+n[2],'לא מכוסה'));
+ return {Q,FC,m:'q',cat:'',ord:[],i:0,sel:null,rev:false,ok:0,t:0,kn:0,ft:0}})();
+function lrnList(){const L=LRN.m==='q'?LRN.Q:LRN.FC;return LRN.cat?L.map((x,i)=>[x,i]).filter(([x])=>(LRN.m==='q'?x[3]:x[2])===LRN.cat).map(([,i])=>i):L.map((_,i)=>i)}
+function lrnShuffle(){const a=lrnList();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}LRN.ord=a;LRN.i=0;LRN.sel=null;LRN.rev=false}
+function lrnMode(m){LRN.m=m;LRN.cat='';lrnShuffle();route()}
+function lrnCat(c){LRN.cat=c;lrnShuffle();route()}
+function lrnPick(o){if(LRN.sel)return;LRN.sel=o;const q=LRN.Q[LRN.ord[LRN.i]];LRN.t++;if(q[1]===o)LRN.ok++;route()}
+function lrnNext(){LRN.i=(LRN.i+1)%LRN.ord.length;if(!LRN.i)lrnShuffle();LRN.sel=null;LRN.rev=false;route()}
+function lrnRev(){LRN.rev=true;route()}
+function lrnKnew(k){LRN.ft++;if(k)LRN.kn++;lrnNext()}
+function lrnReset(){LRN.ok=LRN.t=LRN.kn=LRN.ft=0;lrnShuffle();route()}
+VW.learn=()=>{if(!LRN.ord.length)lrnShuffle();const isQ=LRN.m==='q',L=isQ?LRN.Q:LRN.FC;
+ const cats=[...new Set(L.map(x=>isQ?x[3]:x[2]))].filter(Boolean).sort((a,b)=>L.filter(x=>(isQ?x[3]:x[2])===b).length-L.filter(x=>(isQ?x[3]:x[2])===a).length).slice(0,12);
+ const n=LRN.ord.length,x=L[LRN.ord[LRN.i]];
+ let card='';
+ if(isQ){const ok=LRN.sel&&LRN.sel===x[1],LB=x[4]?{Y:'כן',P:'רק בתנאים',N:'לא'}:QL;
+  card=`<div class="dcard quiz lrn-card"><p class="lrn-src">שאלה ${LRN.i+1} מתוך ${n} · ${esc(x[3])}</p><p class="qq">${esc(x[0])}</p>
+  <div class="qopts">${['Y','P','N'].map(o=>`<button class="${LRN.sel?(o===x[1]?'right':o===LRN.sel?'wrong':'dim'):''}" onclick="lrnPick('${o}')" ${LRN.sel?'disabled':''}>${LB[o]}</button>`).join('')}</div>
+  ${LRN.sel?`<div class="qres ${ok?'ok':'no'}"><b>${ok?'נכון!':'לא נכון – התשובה: '+LB[x[1]]}</b><p>${esc(x[2])}</p></div><div class="qfoot"><button class="qnx" onclick="lrnNext()">שאלה הבאה ›</button></div>`:''}
+  <div class="lrn-score"><span>בסשן הזה: ${LRN.ok} נכונות מתוך ${LRN.t}</span><button onclick="lrnReset()">התחלה מחדש</button></div></div>`}
+ else{card=`<div class="dcard quiz lrn-card"><p class="lrn-src">כרטיס ${LRN.i+1} מתוך ${n} · ${esc(x[2])}</p><p class="qq">${esc(x[0])}</p>
+  ${LRN.rev?`<div class="fc-ans">${esc(x[1])}</div><div class="fc-btns"><button class="y" onclick="lrnKnew(1)">ידעתי ✓</button><button class="n" onclick="lrnKnew(0)">לא ידעתי</button></div>`:`<div class="qfoot"><button class="qnx" onclick="lrnRev()">הצגת התשובה</button><button class="qnx" style="background:none;color:var(--blue)" onclick="lrnNext()">דילוג ›</button></div>`}
+  <div class="lrn-score"><span>בסשן הזה: ידעת ${LRN.kn} מתוך ${LRN.ft}</span><button onclick="lrnReset()">התחלה מחדש</button></div></div>`}
+ return `<div class="wrap sec"><h2 class="t">לימוד ותרגול</h2>
+ <div class="lrn-note" role="note"><b>אזור לימוד אישי בלבד</b>התשובות והניקוד שלך לא נשמרים ולא נבדקים על ידי אף אחד. זה לא מבחן ולא בדיקה – רק תרגול ולימוד לשימוש אישי. בריענון הדף הכל מתאפס.</div>
+ <div class="lrn-mode" role="tablist"><button class="${isQ?'on':''}" onclick="lrnMode('q')">שאלות אמריקאיות (${LRN.Q.length})</button><button class="${!isQ?'on':''}" onclick="lrnMode('f')">כרטיסיות שאלה-תשובה (${LRN.FC.length})</button></div>
+ <div class="lrn-cats"><button class="${!LRN.cat?'on':''}" onclick="lrnCat('')">הכל</button>${cats.map(c=>`<button class="${LRN.cat===c?'on':''}" onclick='lrnCat(${JSON.stringify(c).replace(/'/g,"&#39;")})'>${esc(c)}</button>`).join('')}</div>
+ ${card}
+ <p class="fine" style="margin-top:14px">השאלות נבנו מהתשובות המאומתות בפורטל (שאלות מהשטח, מקרים, לא מכוסה). תשובות שעדיין בבירור מול החטיבות (⚠) לא נכללות.</p></div>`};
 addEventListener('hashchange',route);route();
 if(matchMedia('(min-width:901px)').matches&&document.body.classList.contains('home')){const i=document.querySelector('.big input');if(i)i.focus({preventScroll:true})}
 addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();(document.querySelector('.big input')||document.querySelector('.hq input')).focus()}});
