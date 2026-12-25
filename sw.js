@@ -1,5 +1,5 @@
-const V='mb-202612250551';
-const FILES=['./','./index.html','./app/manifest.json','./app/three.min.js','./app/icon-192.png','./app/icon-512.png','./app/apple-touch-icon.png'];
+const V='mb-202612250716';
+const FILES=['./','./index.html','./app/manifest.json?v=4','./app/three.min.js','./app/icon-192.png?v=4','./app/icon-512.png?v=4','./app/apple-touch-icon.png?v=4'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
