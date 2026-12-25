@@ -1,4 +1,4 @@
-const V='mb-202612251005';
+const V='mb-202612251139';
 const FILES=['./','./index.html','./app/manifest.json?v=4','./app/three.min.js','./app/icon-192.png?v=4','./app/icon-512.png?v=4','./app/apple-touch-icon.png?v=4'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>{const old=k.filter(x=>x!==V);return Promise.all(old.map(x=>caches.delete(x))).then(()=>self.clients.claim()).then(()=>old.length?self.clients.matchAll({type:'window'}).then(L=>{/* not awaited: the page load itself waits for this activation */L.forEach(c=>{let ok=0;const m=new MessageChannel();m.port1.onmessage=e=>{ok=e.data};c.postMessage({v:V},[m.port2]);setTimeout(()=>{if(ok)return;const u=new URL(c.url);u.search='?u='+V;c.navigate(u.href).catch(()=>0)},600)})}):0)}))});

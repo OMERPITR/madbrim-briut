@@ -1044,6 +1044,7 @@ html,body,body main{background:#EEF2FB!important}
 /* phones without 3D: the opening logo plays alone, then the page appears */
 .s3.no3 .tx,.s3.no3 .lbs{transition:opacity .5s}body:has(.zl) .s3.no3 .tx,body:has(.zl) .s3.no3 .lbs{opacity:0}
 body.ww-home .s3.no3{height:auto;padding-bottom:44px}
+#wsheet #wtxt{min-height:230px;line-height:1.5}
 </style>
 <link rel="manifest" href="app/manifest.json?v=4"><meta name="theme-color" content="#293768"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="מדברים בריאות"><link rel="apple-touch-icon" href="app/apple-touch-icon.png?v=4"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImlnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM0Q2Q0VEIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTcyMzZBIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImlzIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM0Q2Q0VEIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMUIyQTZCIi8+PC9saW5lYXJHcmFkaWVudD48ZmlsdGVyIGlkPSJpZiIgeD0iLTMwJSIgeT0iLTMwJSIgd2lkdGg9IjE2MCUiIGhlaWdodD0iMTcwJSI+PGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjIiIHN0ZERldmlhdGlvbj0iMiIgZmxvb2QtY29sb3I9IiMwQTEwMzYiIGZsb29kLW9wYWNpdHk9Ii4zNSIvPjwvZmlsdGVyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIzIiBmaWxsPSJ1cmwoI2lnKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuMDAgMC4wMCkgc2NhbGUoMS4wKSI+PHBhdGggZD0iTTI3IDE3SDczQzgyLjUwMCAxNyA4OSAyMy41MDAgODkgMzNWNTZDODkgNjUuNTAwIDgyLjUwMCA3MiA3MyA3Mkg1MEwzMi41MDAgODUuNTAwQzMxIDg2LjcwMCAyOSA4NS42MDAgMjkgODMuNzAwVjcySDI3QzE3LjUwMCA3MiAxMSA2NS41MDAgMTEgNTZWMzNDMTEgMjMuNTAwIDE3LjUwMCAxNyAyNyAxN1oiIGZpbGw9IiNmZmYiIGZpbHRlcj0idXJsKCNpZikiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMyAyNy4yMikgc2NhbGUoLjU0KSIgZD0iTTAgMS4zQzYgLjMgMTMgMCAxOS41IDBDMzUgMCA0NSA3IDUwIDE5LjJDNTUgNyA2NSAwIDgwLjUgMEM4NyAwIDk0IC4zIDEwMCAxLjNWMjMuOUM5NSAyMy44IDkwIDI0IDg2IDI0LjJDNzYgMjQuNzAwIDY5LjcwMCAyNy41MDAgNjkuNzAwIDMxLjQ1MEM2OS43MDAgMzUuNDAwIDc2IDM4LjIwMCA4NiAzOC43MDBDOTAgMzkgOTUgMzkuMTAwIDEwMCAzOS4xMDBWNjIuNzAwQzk0IDYzLjcwMCA4NyA2NCA4MC41MDAgNjRDNjUgNjQgNTUgNTYgNTAgNDMuODAwQzQ1IDU2IDM1IDY0IDE5LjUwMCA2NEMxMyA2NCA2IDYzLjcwMCAwIDYyLjcwMFYzOS4xMDBDNSAzOS4xMDAgMTAgMzkgMTQgMzguNzAwQzI0IDM4LjIwMCAzMC4zMDAgMzUuNDAwIDMwLjMwMCAzMS40NTBDMzAuMzAwIDI3LjUwMCAyNCAyNC43MDAgMTQgMjQuMjAwQzEwIDI0IDUgMjMuODAwIDAgMjMuOTAwWiIgZmlsbD0idXJsKCNpcykiLz48L2c+PC9zdmc+"><link rel="alternate icon" type="image/png" href="app/icon-192.png?v=4">
 <script>(function(){var d=document.documentElement,q=0;try{q=sessionStorage.getItem('ww')}catch(e){}if(/^#?\/?$/.test(location.hash)&&!q&&!matchMedia('(prefers-reduced-motion:reduce)').matches){d.classList.add('zl-pre');setTimeout(function(){if(!document.querySelector('.zl'))d.classList.remove('zl-pre')},9000)}})()</script>
@@ -1296,7 +1297,7 @@ addEventListener('appinstalled',()=>{DIP=null;toast('האפליקציה הותק
 var STANDALONE=(()=>{try{return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}catch(e){return false}})();
 function appInstall(){if(DIP){DIP.prompt();DIP.userChoice.finally(()=>DIP=null)}else location.hash='#/app'}
 function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)}
-try{if('serviceWorker' in navigator&&location.protocol==='https:'){if(/^\?u=/.test(location.search))history.replaceState(null,'',location.pathname+location.hash);navigator.serviceWorker.addEventListener('message',e=>{if(e.data&&e.data.v&&e.ports[0]){e.ports[0].postMessage(1);if(e.data.v!=='mb-202612251005')location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update().catch(()=>{});let hid=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>18e5)r.update().catch(()=>{})});r.addEventListener('updatefound',()=>{const w=r.installing;w&&w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)toast('מתעדכן לגרסה החדשה')})})}).catch(()=>{})}}catch(e){}
+try{if('serviceWorker' in navigator&&location.protocol==='https:'){if(/^\?u=/.test(location.search))history.replaceState(null,'',location.pathname+location.hash);navigator.serviceWorker.addEventListener('message',e=>{if(e.data&&e.data.v&&e.ports[0]){e.ports[0].postMessage(1);if(e.data.v!=='mb-202612251139')location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update().catch(()=>{});let hid=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>18e5)r.update().catch(()=>{})});r.addEventListener('updatefound',()=>{const w=r.installing;w&&w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)toast('מתעדכן לגרסה החדשה')})})}).catch(()=>{})}}catch(e){}
 function notifOn(){return LS.g('ntf',0)&&typeof Notification!=='undefined'&&Notification.permission==='granted'}
 function notifAsk(){if(typeof Notification==='undefined'){toast('המכשיר לא תומך בהתראות');return}
  Notification.requestPermission().then(p=>{if(p==='granted'){LS.s('ntf',1);toast('ההתראות הופעלו ✓');notifShow('התראות פעילות','נעדכן אתכם כשיש משהו חדש בפורטל')}else toast('ההתראות לא אושרו במכשיר');route()})}
@@ -2698,7 +2699,7 @@ function zsCov(){const m=SS.fam[SS.cur],pk=pkgOf(m),n=SS.fam.length,G=g=>SIM.pro
 function zsRes(){const R=zsCalc(),{C,rows,T,net,base,sav,best,codes}=R,n=SS.fam.length,mx=Math.max(...T,1),ord=C.map((c,i)=>[c,T[i],i]).filter(x=>x[1]>0).sort((a,b)=>a[1]-b[1]),pc=base>0?Math.round((1-net/base)*100):0,cd=codes.filter(c=>/\d/.test(c)&&!/אין|ללא/.test(c)).join(' / '),dif=net-T[0]>.005;
  window.SIMT={t:net,s:sav,n:rows.map(r=>r.cl.net)};
  const allL=[...new Set(rows.flatMap(r=>r.L))],why=[...new Set(allL.map(k=>k==='s1'||k==='s3'?'s2':k))].filter(k=>WHY[k]).slice(0,3);
- const  txt=`*מדיכלל – כלל ביטוח*\nמחיר משוער: *${f2(net)} ₪ לחודש*\n${n===1?'מבוטח אחד':n+' מבוטחים'}: ${rows.map(r=>`${r.m.r} (גיל ${r.m.a})`).join(', ')}${cd?`\nכולל הנחה בקוד ${cd}`:''}${sav>.5?`\nחיסכון של כ-${f2(sav)} ₪ בחודש לעומת ממוצע החברות הגדולות${dif?', על אותם מוצרים':''}`:''}\n\nהמחיר סופי רק אחרי חיתום רפואי.`;
+ const  txt=`*מדיכלל – כלל ביטוח*\nמחיר משוער: *${f2(net)} ₪ לחודש*\n${n===1?'מבוטח אחד':n+' מבוטחים'}: ${rows.map(r=>`${r.m.r} (גיל ${r.m.a})`).join(', ')}\nכיסויים: ${allL.map(k=>PN[k]||k).join(', ')}${cd?`\nכולל הנחה בקוד ${cd}`:''}${sav>.5?`\nחיסכון של כ-${f2(sav)} ₪ בחודש לעומת ממוצע החברות הגדולות${dif?', על אותם מוצרים':''}`:''}\n\nהמחיר סופי רק אחרי חיתום רפואי.`;
  return `<div class="zx"><div class="zx-t"><small>${n===1?'ההצעה למבוטח אחד':'ההצעה ל-'+n+' מבוטחים'}</small><p class="zx-p"><b>${f2(net)}</b><span>₪ לחודש</span></p>${base-net>.005?`<p class="zx-d"><s>${f2(base)} ₪</s><em>${pc}% הנחה</em>${cd?`<span>קוד ${esc(cd)}</span>`:''}</p>`:codes[0]?`<p class="zx-d"><span>${esc(codes.join(' / '))}</span></p>`:''}</div>
  <div class="zx-b"><ul class="zx-l">${rows.map((r,i)=>`<li><details ${ZO['d'+i]?'open':''} ontoggle="ZO['d${i}']=this.open?1:0"><summary><span><b>${zsN(r.m)}, ${r.m.a}</b><small>${r.cl.lines.length===1?'כיסוי אחד':r.cl.lines.length+' כיסויים'}</small></span><strong>${f2(r.cl.net)} ₪</strong></summary><dl>${r.cl.lines.map(([k,v])=>`<div><dt>${esc(PN[k]||k)}</dt><dd>${f2(v*(1-r.cl.r(k)/100))}</dd></div>`).join('')||'<div><dt>לא נבחר כיסוי</dt></div>'}</dl></details></li>`).join('')}</ul>
  ${ord.length>1?`<div class="zx-c"><h3>${sav>.5?`${f2(sav)} ₪ פחות מממוצע המתחרים`:'מול המתחרים'}</h3>${sav>.5?`<p>חיסכון של כ-${Math.round(sav*12).toLocaleString('he-IL')} ₪ בשנה${best?'. המחיר הנמוך מבין 5 החברות':''}</p>`:''}${ord.map(([c,v,i])=>`<div class="zy${i?'':' me'}"><span>${i?esc(c.n):'כלל'}</span><i><i style="width:${Math.max(6,v/mx*100).toFixed(1)}%"></i></i><b>${f2(v)}</b></div>`).join('')}<p class="zn">${dif?'ההשוואה רק על מוצרים שיש להם מחירון בכל החברות. לכן הסכום של כלל כאן נמוך ממחיר ההצעה.':'ההשוואה על אותם מוצרים בכל החברות.'}</p></div>`:''}
@@ -2875,6 +2876,140 @@ const home20=VW[''];VW['']=()=>{PBO=0;return home20()};
 {const i=PT.findIndex(p=>p[0]==='teeth');if(i>=0)PT.splice(i,1)}
 /* no 3D on this device: do not wait for a body that will never come, let the logo finish and show the page */
 {const m20=B3.mount;B3.mount=function(){m20.call(this);const e=this.st;if(!e||!e.classList.contains('ww-pre'))return;const t0=performance.now(),o=new MutationObserver(()=>{if(!e.classList.contains('no3'))return;o.disconnect();setTimeout(()=>{if(!e.isConnected)return;clearTimeout(this.wT);wSeen=1;this.wi=null;try{sessionStorage.setItem('ww','1')}catch(x){}zShut();e.classList.remove('ww-cine','ww-pre')},Math.max(0,3000-(performance.now()-t0)))});o.observe(e,{attributes:true,attributeFilter:['class']})}}
+/* ===== the message to the agent: verdict first, one emoji per kind of fact, short blocks ===== */
+const M_CI=['תעוקת חזה','צנתור עם סטנט','TIA – אירוע מוחי חולף','רגישות לגלוטן או אלרגיה לחיטה','סוכרת סוג 2','דום לב או השתלת קוצב/דפיברילטור','החלפת מסתם בצנתור (TAVI)','ציסטה במוח או מלפורמציה של כלי דם','עיוורון או חירשות ממום מלידה שהתגלה לפני גיל 3','פטירה תוך 14 יום מגילוי המחלה'],
+M_CA=['סרטן in situ (חוץ משד)','סרטן עור בסיסי','סרטן ערמונית בדרגה נמוכה (גליסון 6) בלי ניתוח','סרטן בלוטת התריס כשלא הוסרה כל הבלוטה','לוקמיה CLL בשלב מוקדם בלי טיפול','סרטן שני בפוליסת פיצוי לסרטן'];
+/* "not covered" cards: the reason, and when it is covered. Same facts as the card */
+const M_NC={
+'ניתוח אצל מנתח שלא בהסכם':'בניתוחים בישראל הכיסוי הוא רק אצל מנתח בהסכם עם כלל.\nמה כן אפשר: התייעצות לפני הניתוח אצל רופא שלא בהסכם, עד 1,500 ₪.',
+'ניתוח אסתטי / הסרת משקפיים':'שניהם מוחרגים בביטוח הניתוחים.\nמתי כן: שיקום שד, וניתוח בריאטרי שעומד בתנאי ה-BMI.',
+'הפלה שלא מסיבה רפואית, עיקור':'שניהם מוחרגים בביטוח הניתוחים.\nמתי כן: הפלה מסיבה רפואית.',
+'ניתוח בריאטרי עם BMI 35 בלי סוכרת':'ה-BMI נמוך ממה שהפוליסה דורשת.\nמתי כן:\n• BMI מעל 40\n• BMI מעל 36 עם סוכרת או לחץ דם',
+'השתלת איבר דרך ביטוח הניתוחים':'השתלות מוחרגות בביטוח הניתוחים.\nאיפה כן: בפוליסת ההשתלות הנפרדת.',
+'כל אירוע בתקופת האכשרה':'בתקופת האכשרה עדיין אין זכאות.\nמתי כן: מקרה שנגרם ישירות מתאונה מכוסה מהיום הראשון.',
+'צנתור עם סטנט':'צנתור לא נחשב ניתוח מעקפים לפי הפוליסה.\nאיפה כן: הצנתור עצמו מכוסה בביטוח הניתוחים, אצל נותן שירות בהסכם.',
+'TIA – אירוע מוחי חולף':'שבץ מזכה בפיצוי רק כשיש חסר נוירולוגי של 8 שבועות לפחות, ונזק שנראה ב-CT או ב-MRI.',
+'סוכרת סוג 2':'רק סוכרת נעורים נחשבת מחלה קשה.\nמתי כן: סוכרת נעורים שהתגלתה לפני גיל 21.',
+'דום לב או השתלת קוצב/דפיברילטור':'הם לא ברשימת 33 המחלות.\nמה כן מכוסה: התקף לב, ניתוח מעקפים, ניתוח לב פתוח למסתם וקרדיומיופתיה.',
+'החלפת מסתם בצנתור (TAVI)':'צנתור או ניתוח זעיר פולשני לא מזכים.\nמתי כן: החלפה או תיקון של מסתם בניתוח לב פתוח.',
+'רגישות לגלוטן או אלרגיה לחיטה':'הן לא נחשבות צליאק לפי הפוליסה.\nמתי כן: צליאק עם ביופסיה חיובית, בגיל 5–35.',
+'פטירה תוך 14 יום מגילוי המחלה':'הפיצוי משולם אם המבוטח לא נפטר מהמחלה תוך 14 יום מהגילוי.\nהחריג: בסרטן מוקדם ובסרטן שני התנאי הזה לא חל.',
+'סרטן in situ (חוץ משד)':'סרטן in situ לא נחשב סרטן לפי הפוליסה.\nמתי כן: בשד הוא נחשב סרטן מוקדם, ומזכה ב-15% מסכום הביטוח.',
+'סרטן ערמונית בדרגה נמוכה (גליסון 6) בלי ניתוח':'בלי ניתוח הוא לא נחשב סרטן לפי הפוליסה.\nמתי כן: אם בוצע ניתוח, הוא נחשב סרטן מוקדם. הפיצוי: 15%, עד 50,000 ₪.',
+'סרטן בלוטת התריס כשלא הוסרה כל הבלוטה':'המקרה הזה מוחרג מהגדרת סרטן.\nמתי כן: כשהוסרה כל הבלוטה.',
+'סרטן שני בפוליסת פיצוי לסרטן':'הפוליסה מסתיימת עם התשלום הראשון (פיצוי לסרטן 2021).\nאיפה כן: במחלות קשות, 25% על סרטן שני, אחרי 5 שנים בלי מחלה.',
+'תרופה להרזיה (אוזמפיק, ווגובי)':'תרופות להרזיה מוחרגות, חוץ משני מצבים.\nמתי כן:\n• BMI מעל 40\n• BMI מעל 36 עם סוכרת או לחץ דם',
+'קנאביס רפואי':'קנאביס מוחרג בתרופות מחוץ לסל.\nהחריג היחיד: תרופה שמכילה רכיבי קנאביס ואושרה במדינה מוכרת.',
+'תרופה למניעת HIV (PrEP)':'תרופות למניעת איידס מוחרגות.\nמתי כן: לנשאים ולחולים.',
+'הקפאת ביציות סוציאלית':'הקפאה לפי בחירה או בגלל גיל לא מכוסה.\nמתי כן: כשהיא טיפול ישיר בליקוי פריון.',
+'IVF בלי ליקוי פריון':'הכיסוי לטיפולי פוריות ניתן רק כשיש ליקוי פריון.',
+'לידה רגילה בבית חולים פרטי':'לידה רגילה היא לא ניתוח, ולכן ביטוח הניתוחים לא מכסה אותה.\nמה כן מכוסה: ניתוח קיסרי, בביטוח הניתוחים. האכשרה 12 חודשים.',
+'ייעוץ אצל רופא משפחה':'רפואת משפחה מוחרגת בייעוצים ובדיקות.\nמה כן אפשר: ייעוץ מקוון עם רופא משפחה, בכתב השירות ״רופא אונליין״, בלי השתתפות עצמית.',
+'ייעוץ אצל רופא ילדים':'רופא ילדים מוחרג בייעוצים ובדיקות.\nמתי כן: כשהוא מומחה גם בתחום נוסף.\nמה כן אפשר: ייעוץ מקוון עם רופא ילדים, בכתב השירות ״רופא אונליין״, בלי השתתפות עצמית.',
+"צ'ק-אפ / בדיקות תקופתיות":'בדיקות תקופתיות מוחרגות.\nמה כן אפשר: מגיל 45 יש בדיקות מניעה, בהחזר של 80%, עד 300 ₪ לבדיקה ועד 1,200 ₪ בשנה.',
+'אבחון קשב / פסיכודידקטי למבוגר':'האבחון מוחרג למבוגרים.\nמתי כן: לילד עד גיל 21, בשירותים לילד.',
+'פסיכולוג או CBT למבוגר':'טיפול נפשי למבוגרים מוחרג בייעוצים ובדיקות.\nמה כן אפשר: עד 2 התייעצויות בשנה עם פסיכיאטר, בהחזר של 80%, עד 800 ₪ לכל אחת.',
+'בדיקה בלי הפניה בכתב מרופא':'בדיקה אבחנתית מכוסה רק במכון מוסמך ועם הפניה בכתב.\nמה צריך: הפניה בכתב מרופא בישראל.',
+'הידרותרפיה למבוגר':'הידרותרפיה לא ברשימת הטיפולים של רפואה משלימה.\nמתי כן: לילד, בשירותים לילד.',
+'ייעוץ דיאטטי להרזיה':'ייעוץ להרזיה מוחרג.\nמתי כן: כשרופא קבע בכתב שיש צורך רפואי.',
+'אביזר שעולה פחות מ-500 ₪':'הכיסוי מתחיל מאביזר שעולה יותר מ-500 ₪.\nמתי כן: על אביזר מעל 500 ₪ יש החזר של 90%, בהוראת רופא מומחה.',
+'נעליים אורתופדיות רגילות':'נעליים רגילות לא מכוסות.\nמתי כן: בהתאמה אישית, ובמצבים שמפורטים בפוליסה.',
+'שתל שמושתל בניתוח (עדשה, פרוטזה) דרך נספח טכנולוגיות':'שתלים שמושתלים בניתוח מוחרגים בטכנולוגיות ואביזרים.\nאיפה כן: בניתוח בחו״ל, עד 60,000 ₪ לשתל, בנספח הניתוחים בחו״ל.',
+'ההפרש מעל 250% מעלות הניתוח בישראל':'ניתוח בחו״ל שלא בהסכם מכוסה עד 250% מעלות אותו ניתוח בישראל. את ההפרש משלם המבוטח.'};
+/* answers that needed a clearer opening */
+const M_QA={
+'האם נוירופידבק מכוסה?':'לא בשם הזה. נוירופידבק לא ברשימת 22 הטיפולים של רפואה משלימה.\nמה כן מופיע: ביופידבק. כדאי לבדוק מול המוקד אם הטיפול של המבוטח נחשב ביופידבק.',
+'באיזה כיסוי נכנס טיפול בגלי הלם?':'צריך לבדוק. הפוליסות לא מזכירות גלי הלם בשמם, וההכרעה אצל מחלקת התביעות.\nשתי אפשרויות:\n• כטיפול מחליף ניתוח\n• כטכנולוגיה לטיפול בכאב, בטכנולוגיות ואביזרים',
+'האם ייעוצים ובדיקות מחזירים את ההשתתפות העצמית של אבחון מהיר?':'צריך לבדוק. הנושא בבירור מול מחלקת התביעות, ועדיין אין תשובה סופית.\nמה ידוע: ההשתתפות העצמית משולמת ישירות לספק האבחון המהיר.',
+'האם PRP או גלי הלם נחשבים מחליפי ניתוח?':'צריך לבדוק. הפוליסה לא מזכירה אותם בשמם, וההכרעה אצל מחלקת התביעות.\nמה כן מכוסה: הזרקות של חומרי שגשוג למפרקים, בטכנולוגיות ואביזרים.',
+'האם הפסקת היריון או גרידה מכוסות בביטוח הניתוחים?':'רק הפלה מסיבה רפואית מכוסה.\nלא מכוסה: הפלה מסיבות אחרות ועיקור.\nגרידה: הפוליסה לא מזכירה אותה בשמה, וההכרעה אצל מחלקת התביעות.',
+'האם ניתוח לייזר בעיניים או קרוס-לינקינג מכוסים?':'לייזר: לתיקון קוצר ראייה הוא מוחרג.\nקרוס-לינקינג: הפוליסה לא מזכירה אותו בשמו, ולכן צריך לבדוק מול מחלקת התביעות.',
+'האם יש החזר על מדרסים, חגורות או סדים?':'מדרסים: לא מכוסים.\nחגורה או סד: מכוסים בטכנולוגיות ואביזרים, אם הם אביזר רפואי עם אישור אמ״ר, עולים יותר מ-500 ₪ ורופא מומחה הורה עליהם.\nנעליים אורתופדיות: רק בהתאמה אישית ובמצבים מסוימים.',
+'איזה קוד הנחה מתאים ללקוח':'כדי למצוא את הקוד צריך ארבעה פרטים על הלקוח:\n• לקוח חדש או קיים\n• גיל\n• מחלות קשות: האם נרכש, ובאיזה סכום\n• ניתוחים: האם נרכש, ובאיזה מסלול\nשלחו לי אותם ואחזור עם הקוד המתאים.',
+'האם מנתח ישראלי שמנתח בחו"ל מכוסה?':'רק אם הוא או שותפו לא ניתחו בישראל ב-6 החודשים שלפני הניתוח.',
+'האם צנתור עם סטנט מזכה בפיצוי?':'לא, במחלות קשות רק ניתוח מעקפים בלב פתוח מזכה בפיצוי.\nאיפה כן: הצנתור עצמו מכוסה בביטוח הניתוחים, אצל נותן שירות בהסכם.',
+'האם תעוקת חזה מזכה בפיצוי?':'לא, במחלות קשות תעוקת חזה לא נחשבת התקף לב.',
+'סרטן מוקדם':'כמה: 15% מסכום הביטוח, עד 50,000 ₪.\nתנאי: הוא התגלה לפני מקרה הביטוח הראשון.',
+'סרטן שני':'כמה: 25% מסכום הביטוח. נחשב מקרה שני לכל דבר.\nתנאים:\n• 5 שנים רצופות בלי סימנים של הסרטן הראשון\n• 5 שנים מהטיפול האחרון, חוץ מטיפול מונע\n• בדיקות תקינות בכל התקופה',
+'אשפוז ממושך של ילד (גיל 3–18)':'כמה: 20% מסכום הביטוח, עד 50,000 ₪, פעם אחת בכל תקופת הביטוח.\nתנאי: 30 ימים רצופים לפחות בבית חולים ציבורי כללי, שהתחילו אחרי האכשרה.\nלא מכוסה: שיקום, סיעוד, אשפוז פסיכיאטרי ואשפוז בגלל היריון.\nשימו לב: הסכום מנוכה מתשלומים אחרים על אותו אשפוז.',
+'צליאק (גיל 5–35)':'כמה: 50% מסכום הביטוח, עד 50,000 ₪.\nתנאי: ביופסיה חיובית ואבחנה של גסטרואנטרולוג.\nלא מכוסה: אלרגיה לחיטה, רגישות לגלוטן וצליאק בלי תסמינים (צליאק שקט).',
+'ייעוצים ובדיקות – למה כלל':'המומחים של אסותא: מאות רופאים מומחים, תור תוך 3 ימי עסקים, 100 ₪ לביקור.\nטיפולי פוריות: עד 30,000 ₪ כשיש ליקוי פריון, גם מהילד הראשון.\nבדיקות: עד 4,500 ₪ לכל בדיקה.\nרופא מומחה: בחירה חופשית.\nפרמיה: מגיל 67 היא לא עולה עם הגיל.',
+'אבחון רפואי מהיר – למה כלל':'מתי פוגשים רופא: תוך יום עבודה.\nהשתתפות עצמית: 160 ₪ לשלב הראשון.\nאולטרסאונד: כבר בשלב הראשון.\nילדים: אבחון מלא, מהלידה.',
+'טכנולוגיות ואביזרים – למה כלל':'החזר: 90% בכלל, מול 75%–80% ברוב הטיפולים אצל המתחרים.\nלדוגמה: על אביזר של 20,000 ₪ מקבלים בחזרה 18,000 ₪.',
+'תרופות מחוץ לסל – למה כלל':'הכיסוי: זהה בכל החברות, ובכלל המחיר נמוך יותר.\nפרמיה: בגיל 56–60 משלמים 74 ₪ בחודש, לפני הנחות.\nמה מקבלים: עד 3,000,000 ₪, תרופה מיוחדת עד 200,000 ₪ בחודש, ובדיקה גנטית להתאמת טיפול בסרטן עד 40,000 ₪.',
+'שיניים':'לא מכוסה. טיפולי שיניים מוחרגים בפוליסות הבריאות.'};
+const M_SIT={'צריך ניתוח בישראל':'לקוח שצריך ניתוח בישראל','אובחנתי בסרטן':'לקוח שאובחן בסרטן','התקף לב, צנתור או ניתוח לב':'לקוח אחרי התקף לב, צנתור או ניתוח לב','שבץ או מחלה נוירולוגית':'לקוח עם שבץ או מחלה נוירולוגית','רופא רשם תרופה שלא בסל':'לקוח שקיבל מרשם לתרופה שלא בסל','צריך בדיקה או רופא מומחה':'לקוח שצריך בדיקה או רופא מומחה','הילד צריך אבחון או טיפול':'ילד שצריך אבחון או טיפול','כאבים, פיזיותרפיה או טיפול משלים':'לקוח עם כאבים, או שצריך פיזיותרפיה או טיפול משלים','צריך אביזר רפואי':'לקוח שצריך אביזר רפואי','בעיה נפשית או רגשית':'לקוח עם קושי נפשי או רגשי','תאונה':'לקוח שעבר תאונה','מחלה כרונית או מחלה מתמשכת':'לקוח עם מחלה כרונית','צריך רופא עכשיו':'לקוח שצריך רופא עכשיו','אשפוז':'לקוח לפני אשפוז או במהלכו'};
+/* the home card "how much", in whole sentences */
+const M_HM={
+surg:'מה מקבלים: כיסוי מלא אצל מנתח בהסכם. אצל מנתח שלא בהסכם אין כיסוי לניתוח.\nהמבוטח משלם: 0 ₪. במסלול 4154: 5,000 ₪.\nאכשרה: 90 יום.',
+amb:'מה מקבלים: החזר של 80%. התייעצות עד 800 ₪, בדיקה עד 4,500 ₪, ועד 13,500 ₪ בשנה לכל הבדיקות.\nהמבוטח משלם: 20%, ומה שמעל התקרה.\nאכשרה: 90 יום. להיריון 365 יום, ולפוריות 730 יום.',
+ci:'מה מקבלים: פיצוי חד-פעמי לפי הסכום שנרכש, עד 700,000 ₪. מכוסים 33 מחלות ואירועים.\nהשתתפות עצמית: אין. זה פיצוי, לא החזר הוצאות.\nאכשרה: 90 יום.',
+ca:'מה מקבלים: פיצוי חד-פעמי לפי הסכום שנרכש, עד 700,000 ₪. על סרטן מוקדם: 15%, עד 50,000 ₪.\nהשתתפות עצמית: אין. זה פיצוי, לא החזר הוצאות.\nאכשרה: 90 יום.',
+drug:'מה מקבלים: עד 3,000,000 ₪, והתקרה מתחדשת כל שנתיים.\nהמבוטח משלם: 300 ₪ לחודש לתרופה, או 500 ₪ לתרופה מיוחדת.\nאכשרה: 90 יום.',
+alt:'מה מקבלים: עד 20 מפגשים בשנה, לכל התחומים יחד, כולל פגישת הייעוץ.\nמטפל בהסכם: המבוטח משלם 47 ₪ לטיפול.\nמטפל אחר: החזר של 50%, עד 140 ₪.\nאכשרה: 90 יום.',
+kid:'מה מקבלים: החזר של 80% או 50%, לפי סוג הטיפול. כולל אבחונים, פסיכולוג, קלינאית תקשורת ועוד.\nגיל: עד 21.\nאכשרה: 3 חודשים. לאבחונים, קשב, פסיכולוג והדרכת הורים 9 חודשים.',
+preg:'מה מקבלים: החזר של 80% על בדיקות היריון, עד 2,000 ₪ לבדיקה ועד 4,500 ₪ בשנה.\nהמבוטח משלם: 20%, ומה שמעל התקרה.\nאכשרה: 365 יום.',
+dx:'מה מקבלים: פגישה עם רופא תוך יום עבודה, ובדיקות תוך 3 ימי עבודה.\nהמבוטח משלם: 160 ₪ לשלב הראשון, ו-320 ₪ לבדיקות נוספות.\nאכשרה: 90 יום.',
+ivf:'מה מקבלים: החזר של 80%, עד 30,000 ₪, פעם אחת בכל תקופת הביטוח.\nתנאי: ליקוי פריון והפניה בכתב ממומחה.\nאכשרה: 730 יום.',
+rep:'מה מקבלים: כיסוי מלא אצל נותן שירות בהסכם. לא בהסכם: עד עלות הניתוח שמופיעה באתר כלל.\nהשתתפות עצמית ואכשרה: לפי פוליסת הניתוחים.',
+abr:'מה מקבלים: כיסוי מלא בהסכם. לא בהסכם: עד 250% מעלות אותו ניתוח בישראל.\nתנאי: חוות דעת של רופא מומחה לפני הנסיעה.\nהשתתפות עצמית: אין. בפיזיותרפיה 20%.\nאכשרה: 90 יום.',
+trn:'מה מקבלים: כיסוי מלא בהסכם. לא בהסכם: עד 5,000,000 ₪ להשתלה.\nבנוסף: פיצוי חד-פעמי של 350,000 ₪ על השתלה בחו״ל.\nאכשרה: 90 יום.',
+tech:'מה מקבלים: החזר של 90%, עד 100,000 ₪ לשנתיים.\nתנאי: הפניה מרופא מומחה. אביזר מכוסה רק אם הוא עולה יותר מ-500 ₪.\nאכשרה: 90 יום. להיריון ולידה 365 יום.',
+onl:'מה מקבלים: רופא משפחה או ילדים אונליין תוך 90 דקות, מומחה אונליין תוך 3 ימי עסקים, ורופא עד הבית תוך 3 שעות.\nהמבוטח משלם:\n• רופא משפחה או ילדים אונליין: חינם\n• רופא עד הבית או מרפאה דחופה: 25 ₪\n• מומחה אונליין: 100 ₪\nאכשרה: אין, מכוסה מהיום הראשון.',
+liv:'מה מקבלים: ליווי עד 18 חודשים, עם רופא אישי, אחות והכנה לוועדה רפואית.\nהמבוטח משלם: 0 עד 150 ₪, לפי השירות.\nאכשרה: 90 יום. לליווי באשפוז 30 יום.',
+bg:'מה מקבלים: מנהל תיק אישי עד 6 חודשים, למי שאובחן באחת המחלות שברשימה.\nהשתתפות עצמית: אין. הטיפולים עצמם על חשבון המבוטח.\nאכשרה: 90 יום.'};
+hSend=function(){waSheet('a',RK[HK]?RK[HK].t:HN[HK],M_HM[HK]+(typeof hQ==='function'?'\nשווה לדעת: '+hQ()[2]+' '+hQ()[1]+'. '+hQ()[3]:''))};
+/* one sign for each kind of line. First match wins */
+const M_E=[[/^(לא מכוס|לא מזכ|מוחרג|לא נחשב)/,'❌'],[/^(מתי כן|איפה כן|מה כן|אפשרות נוספת|אפשרות|עיסויים שכן|שתי אפשרויות)/,'💡'],[/^(שימו לב|חשוב|מגבלה|החריג|תנאי הישרדות)/,'⚠️'],[/^(המבוטח משלם|השתתפות עצמית|תשלום|פרמיה|מטפל בהסכם)/,'💳'],[/^מכוסה מהיום/,'✅'],[/^אכשרה|^מכוסה מ-/,'⏳'],[/^רושמים/,'✍️'],[/^(הבדיקות|מה כלול)/,'🧪'],[/^תאונה/,'🚑'],[/^(תנאי|תנאים|הפניה|מה צריך(?! לעשות)|בשני תנאים)/,'📋'],[/^(מה מצרפים|מסמכים)/,'📎'],[/^(טלפון|מוקד)/,'📞'],[/^(שעות|זמן|זמינות|מתי פוגשים|ייעוץ$)/,'🕒'],[/^(גיל|לילד|עד גיל)/,'👤'],[/^(אצל מי|אילו טיפולים)/,'👩‍⚕️'],[/^איפה/,'📍'],[/^(אשפוז|ניתוח)/,'🏥'],[/^(מה צריך לעשות|השלבים)/,'📝'],[/^(המקור|הבסיס)/,'📖'],[/^לדוגמה/,'🔎'],[/^שווה לדעת/,'💡'],[/^(מה מקבלים|כמה|החזר|תקרה|פיצוי|מפגשים|התייעצ|ההנחה לפי|בדיק|פוריות|פונדקאות|השתלה|דם טבורי|מטפל אחר|בהסכם|לא בהסכם|שתל)/,'💰']];
+const mE=l=>{const m=M_E.find(x=>x[0].test(l));return m?m[1]:'🔹'};
+const mOut=/^(לא מכוס|לא נחשב|לא כולל|TIA לא|צנתור לא|תעוקת חזה לא|תיקון מסתם בצנתור לא)/;
+/* a line that opens with Latin letters or a number would jump to the left in WhatsApp */
+const mR=t=>t.split('\n').map(l=>{const m=l.match(/[A-Za-z\u0590-\u05ff]/);return l.trim()&&(!m||/[A-Za-z]/.test(m[0]))?'\u200f'+l:l}).join('\n');
+const mFix=b=>b.replace(/^• היריון ולידה: 12/gm,'• אכשרה בהיריון ולידה: 12').replace(/^• היריון ולידה 365$/gm,'• אכשרה בהיריון ולידה: 365 יום').replace(/^• היריון 365$/gm,'• אכשרה בהיריון: 365 יום').replace(/^• פוריות 730$/gm,'• אכשרה בפוריות: 730 יום').replace(/^• אשפוז 30$/gm,'• אכשרה באשפוז: 30 יום').replace(/^• תאונה: אין$/gm,'• תאונה: בלי אכשרה, מהיום הראשון').replace(/^• אכשרה: אין$/gm,'• אכשרה: אין, מכוסה מהיום הראשון').replace(/ב-אק/g,'באק').replace(/בגילאי/g,'בגיל').replace(/מגיל 70: 50%( מהסכום)?/g,'מגיל 70 מקבלים 50% מהסכום');
+/* the verdict: only a question about cover gets ✅ or ❌ */
+const mNeu=/אכשרה|השתתפות עצמית|צריך|המחיר|בנפרד|בינואר|נמכר רק|בתקרה|כפול/;
+function mTop(t,x){let m;
+ if(m=x.match(/^לא מכוסה\.?\s*([^]*)$/))return '❌ *לא מכוסה*'+(m[1]?'\n'+m[1]:'');
+ if(m=x.match(/^צריך לבדוק\.\s*([^]*)$/))return '🔎 *צריך לבדוק*\n'+m[1];
+ const n=mNeu.test(t)&&!/מכוס|מחזיר|לתבוע/.test(t);
+ if(m=x.match(/^לא( בשם הזה)?([,.])\s*([^]*)$/))return (n?'👉':'❌')+' *לא'+(m[1]||'')+'*'+m[2]+' '+m[3];
+ if(m=x.match(/^כן([,.])\s*([^]*)$/))return (n?'👉':'✅')+' *כן*'+m[1]+' '+m[2];
+ if(/^רק /.test(x)&&/^האם|מזכה/.test(t))return '🟡 '+x;
+ return '👉 '+x}
+function mBody(t,b){const L=b.split('\n'),B=[];let cur=null,step=0,first=1;
+ const push=(k,s)=>{cur={k,s:[s]};B.push(cur)};
+ L.forEach(l=>{l=l.trim();if(!l){cur=null;return}let m;
+  if(m=l.match(/^(\d+)\.\s+(.+)$/)){const n=(+m[1]<10?m[1]+'\ufe0f\u20e3':m[1]+'.')+' '+m[2];if(cur)cur.s.push(n);else push('l',n);return}
+  if(l.startsWith('• ')){const x=l.slice(2),q=x.match(/^([^:.]{2,46}):\s+(.+)$/);
+   const y=(cur&&cur.lab||!q)?'• '+(q?'*'+q[1]+':* '+q[2]:x):mE(q[1])+' *'+q[1]+':* '+q[2];
+   if(cur&&(cur.lab||cur.k==='u'))cur.s.push(y);else push('u',y);return}
+  if(m=l.match(/^([^:.]{2,46}(?:\d\.\d[^:.]*)?|מכוסה מ-[^:]+):(?:\s+(.+))?$/)){push('b',(first&&/^(כן|לא|רק) ?/.test(m[1])?mTop(t,l):mE(m[1])+' *'+m[1]+':*'+(m[2]?' '+m[2]:'')));cur.lab=!m[2];first=0;return}
+  if(first){push('v',mTop(t,l))}else push('p',(/לא מכוס|מוחרג|אין החזר|אין כיסוי/.test(l)?'❌ ':'🔹 ')+l);first=0});
+/* a long list of facts: each sign once, the rest are plain dots */
+ B.forEach(x=>{if(x.k!=='u'||x.s.length<4)return;const u={};x.s=x.s.map(l=>{const e=l.split(' ')[0];if(e==='•')return l;const d=e==='🔹'||u[e];u[e]=1;return d?'• '+l.slice(e.length+1):l})});
+ return B.map((x,i)=>x.s.join('\n')+(i<B.length-1?(x.k==='u'&&x.s.length===1?'\n':'\n\n'):'')).join('')}
+/* a serious illness: the policy's terms, one to a line */
+function mIll(t,b){const S=b.split(/\.\s+/).map(x=>x.replace(/\.$/,'').trim()).filter(Boolean),Y=S.filter(x=>!mOut.test(x)),N=S.filter(x=>mOut.test(x));
+ return '*'+t+'*\n_ביטוח מחלות קשות_\n\n📋 *התנאים לפיצוי:*\n'+Y.map(x=>'• '+x).join('\n')+(N.length?'\n\n'+N.map(x=>'❌ '+x).join('\n'):'')}
+msgItem=function(t,b){t=tidy(t);b=mFix(tidy(b));let m;
+ if(m=t.match(/^לא מכוסה:\s*(.+)$/)){t=m[1];b=M_NC[t]||b.replace(/^לא מכוס(ה|ים|ות)\.?\s*/,'');if(!b||/^מוחרג(ים|ות|ת)?\.?$/.test(b))b='הפוליסה מחריגה את זה במפורש.';
+  const k=M_CI.includes(t)?'במחלות קשות':M_CA.includes(t)?'בביטוח סרטן':'';return '*'+t+'*\n\n❌ *'+(k?'לא מזכה בפיצוי '+k:'לא מכוסה')+'*\n'+mBody(t,'\u0001'+b).replace(/^👉 \u0001/,'').replace('\u0001','')}
+ if(m=t.match(/^מחלות קשות: (.+)$/))return mIll(m[1],b);
+ const s=AK.SIT.find(x=>x.t===t&&x.i.length);
+ if(s){const no=s.no.slice(0,3);return '*'+(M_SIT[t]||t)+'*\n\nאלה הכיסויים שיכולים לעזור, אם נרכשו:\n\n'+s.i.map(i=>'✅ *'+tidy(i[1])+'*\n'+mFix(tidy(i[2]))).join('\n\n')+(no.length?'\n\n❌ *לא מכוסה:*\n'+no.map(x=>'• '+tidy(x)).join('\n'):'')+(s.st.length?'\n\n📝 *מה עושים עכשיו:*\n'+s.st.map((x,i)=>(i+1)+'\ufe0f\u20e3 '+tidy(x)).join('\n'):'')}
+ b=M_QA[t]||b;
+ if(/^למה כלל|למה כלל$/.test(t))return '🏆 *'+t+'*\n\n'+mBody(t,b).replace(/^[🔹🕒💰👤] (\*המומחים)/mu,'⭐ $1').replace(/^• \*כלל:\*/gm,'✅ *כלל:*');
+ if(/^הנחת כלל סייל/.test(t))return '🎁 *'+t+'*\n\n'+mBody(t,b);
+ return '*'+t+'*\n\n'+mBody(t,b)};
+const M_FT='_המידע כללי, מתוך פורטל "מדברים בריאות" של כלל ביטוח. מה שקובע הוא תנאי הפוליסה._',M_BY='יש עוד שאלה? אפשר לכתוב לי 🙂';
+/* waiting periods: one heading per date */
+wSend=function(){const s=wDate();waSheet('a','תקופת אכשרה – ביטוח שמתחיל ב-'+dmy(s),VT.map(v=>{const W=WT.filter(v[3]),D=[...new Set(W.map(w=>w[3]?dmy(addW(s,w[3],w[4])):''))];return D.map(d=>(d?'מכוסה מ-'+d+' ('+v[2].replace(/ בלי כיסוי.*/,'')+')':'מכוסה מהיום הראשון')+':\n'+W.filter(w=>(w[3]?dmy(addW(s,w[3],w[4])):'')===d).map(w=>'• '+w[1]+(w[2]?' ('+w[2]+')':'')).join('\n')).join('\n\n')}).join('\n\n')+'\n\nשימו לב: מקרה שקרה בתוך האכשרה לא מכוסה, גם אחרי שהיא נגמרת. במקרה שנגרם ישירות מתאונה אין אכשרה.')};
+simCopy=function(b){navigator.clipboard&&navigator.clipboard.writeText(mR(mQuote($('#simtxt').textContent)).replace(/\*/g,''));b.textContent='הועתק ✓';setTimeout(()=>{if(b.isConnected)b.textContent='העתקה ללקוח'},1800)};
+const mQuote=q=>{const L=tidy(q).split('\n').filter(Boolean);return L.map((l,i)=>i===0?'🧾 '+l:/^מחיר משוער/.test(l)?'\n💰 '+l:/מבוטח/.test(l)&&/גיל/.test(l)?'\n👥 '+l.replace(/^([^:]+): /,'*$1:*\n• ').replace(/\), /g,')\n• '):/^כיסויים/.test(l)?'\n🛡️ '+l.replace(/^([^:]+):/,'*$1:*'):/^כולל הנחה/.test(l)?'\n🎁 '+l:/^חיסכון/.test(l)?'📉 '+l:'\n⚠️ '+l).join('\n')};
+agMsg=function(){if(PEND.txt!=null)return PEND.txt;const sig=tidy(LS.g('sig','')),I=PEND.items,n=I?I.length:0,T=PEND.title||'';
+ const body=PEND.kind==='quote'?'היי 👋\nהנה הצעת מחיר משוערת ללקוח:\n\n'+mQuote(PEND.body):PEND.kind==='multi'?(n>1?'היי 👋\nריכזתי לך את כל התשובות:\n\n':'היי 👋\nהנה התשובה:\n\n')+I.map((x,i)=>msgItem(x[0],x[1]).replace(/^(\D{0,3})\*/u,n>1?'$1*'+(i+1)+'. ':'$1*')).join('\n\n──────────\n\n'):'היי 👋\nהנה '+(/^טלפון:/.test(PEND.body||'')?'הטלפון':/[?]$/.test(T)||/^לא מכוסה:/.test(T)?'התשובה':'הפרטים')+':\n\n'+msgItem(T,PEND.body);
+ return mR(body+'\n\n'+M_BY+'\n\n'+M_FT+(sig?'\n\n'+sig:''))};
+shareTxt=function(t){const i=t.indexOf('\n');return mR((i>0?msgItem(t.slice(0,i),t.slice(i+1)):tidy(t))+'\n\n'+M_FT)};
 
 addEventListener('hashchange',route);route();
 if(matchMedia('(min-width:901px)').matches&&document.body.classList.contains('home')){const i=document.querySelector('.big input');if(i)i.focus({preventScroll:true})}
